@@ -1,0 +1,7 @@
+import * as zod from 'zod'
+
+export const schemaForgetPassword = zod.object({
+
+  email: zod.string().nonempty("Email is required").regex(/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/, "Invalid email address"),
+
+})
